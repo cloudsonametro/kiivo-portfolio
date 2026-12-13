@@ -1,0 +1,10 @@
+{
+  "size": [
+    1920,
+    1080
+  ],
+  "frames": 84,
+  "fps": 24,
+  "disparityMax": 0.8312,
+  "note": "disparity = 0.7/depth_m, stored normalised to disparityMax"
+}

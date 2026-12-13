@@ -1,0 +1,22 @@
+{
+  "source": "4cd531f23085f3d9336022638ef1f0d30268c9f063dc87821e2f35b3344c444c",
+  "recipe": 2,
+  "frames": 144,
+  "fps": 24,
+  "width": 2560,
+  "height": 1440,
+  "samples": 192,
+  "minimumSamples": 64,
+  "threshold": 0.008,
+  "grassRawDetail": 0.15,
+  "interpolation": false,
+  "status": "complete",
+  "ready": true,
+  "renderedFrames": 144,
+  "duration": 6,
+  "closure": {
+    "meanAbsolute8bit": 0.16696253418922424,
+    "p99Absolute8bit": 2.0
+  },
+  "video": "media/contact/quality-v2/contact-native-1440p.mp4"
+}

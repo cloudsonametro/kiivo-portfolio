@@ -1,0 +1,30 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+
+# the page is one big HTML file - let it revalidate so edits show up,
+# but a matching ETag returns a cheap 304 when nothing changed
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# fingerprint-free static assets - safe to cache hard
+/icon-32.png
+  Cache-Control: public, max-age=31536000, immutable
+/icon-180.png
+  Cache-Control: public, max-age=31536000, immutable
+/icon-192.png
+  Cache-Control: public, max-age=31536000, immutable
+/icon-512.png
+  Cache-Control: public, max-age=31536000, immutable
+/og-image.png
+  Cache-Control: public, max-age=604800
+/site.webmanifest
+  Cache-Control: public, max-age=86400
+
+# Runtime names are stable; revalidate so both staged updates become visible.
+/media/*
+  Cache-Control: public, max-age=0, must-revalidate

@@ -1,0 +1,15 @@
+{
+  "ready": false,
+  "status": "paused",
+  "fps": 24,
+  "frames": 64,
+  "duration": 2.6666666666666665,
+  "originalMotionSpeed": true,
+  "renderedFrames": 1,
+  "width": 1920,
+  "height": 1080,
+  "interpolation": false,
+  "currentFrame": 2,
+  "poster": "media/hero/hero-film-poster.jpg",
+  "reason": "User deferred homepage until About, Contact, Menu, Animation and Work are finished."
+}
